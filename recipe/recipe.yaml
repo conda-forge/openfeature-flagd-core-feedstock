@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.0"
+  version: "2.1.0"
 
 package:
   name: openfeature-flagd-core
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/openfeature-flagd-core/openfeature_flagd_core-${{ version }}.tar.gz
-  sha256: b416396949ee766f791ade3c5880fb15407b774349ee13b72f5e76ccfe932ca8
+  sha256: ee400821c3bc87b635f64b78ad49fea35cd8f47e98da5daeb15d14f7181581a8
 
 build:
   number: 0
